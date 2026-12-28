@@ -87,7 +87,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person001121"
       ]
      ],
-     "vv": "ssrq-person001121"
+     "vv": "ssrq-person001121",
+     "rec": "ssrq:person001121",
+     "recname": "Almen von, Hans, von Lauterbrunnen"
     }
    ]
   },
@@ -235,7 +237,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-4b42bfe6"
       ]
      ],
-     "vv": "thun-per-4b42bfe6"
+     "vv": "thun-per-4b42bfe6",
+     "rec": "thun:per-4b42bfe6",
+     "recname": "Andres von Strußburg"
     }
    ]
   },
@@ -349,7 +353,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-a6d25a13"
       ]
      ],
-     "vv": "thun-per-a6d25a13"
+     "vv": "thun-per-a6d25a13",
+     "rec": "thun:per-a6d25a13",
+     "recname": "Entz von Ansoltingen"
     }
    ]
   },
@@ -453,7 +459,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-17d0c9dd"
       ]
      ],
-     "vv": "thun-per-17d0c9dd"
+     "vv": "thun-per-17d0c9dd",
+     "rec": "thun:per-17d0c9dd",
+     "recname": "Heini von Anßlitingen"
     },
     {
      "grade": "möglich",
@@ -467,7 +475,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-7c9f2c89"
       ]
      ],
-     "vv": "thun-per-7c9f2c89"
+     "vv": "thun-per-7c9f2c89",
+     "rec": "thun:per-7c9f2c89",
+     "recname": "Heintzman von Ansoltingen"
     }
    ]
   },
@@ -570,7 +580,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person002959"
       ]
      ],
-     "vv": "ssrq-person002959"
+     "vv": "ssrq-person002959",
+     "rec": "ssrq:person002959",
+     "recname": "Bach von (de Rivo), Otto"
     },
     {
      "grade": "möglich",
@@ -584,7 +596,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person002952"
       ]
      ],
-     "vv": "ssrq-person002952"
+     "vv": "ssrq-person002952",
+     "rec": "ssrq:person002952",
+     "recname": "Bach, Otto"
     }
    ]
   },
@@ -655,7 +669,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-per026179"
       ]
      ],
-     "vv": "ssrq-per026179"
+     "vv": "ssrq-per026179",
+     "rec": "kf:per026179",
+     "recname": "Rudolf von Baldegg"
     },
     {
      "grade": "wahrscheinlich",
@@ -669,7 +685,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-2d7c41e3"
       ]
      ],
-     "vv": "thun-per-2d7c41e3"
+     "vv": "thun-per-2d7c41e3",
+     "rec": "thun:per-2d7c41e3",
+     "recname": "Ruodolff von Baldegg"
     },
     {
      "grade": "wahrscheinlich",
@@ -683,7 +701,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person003199"
       ]
      ],
-     "vv": "ssrq-person003199"
+     "vv": "ssrq-person003199",
+     "rec": "ssrq:person003199",
+     "recname": "Baldegg, Rudolf"
     },
     {
      "grade": "möglich",
@@ -894,7 +914,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person087209"
       ]
      ],
-     "vv": "ssrq-person087209"
+     "vv": "ssrq-person087209",
+     "rec": "ssrq:person087209",
+     "recname": "Balmer, Hanns"
     }
    ]
   },
@@ -1010,7 +1032,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person003360"
       ]
      ],
-     "vv": "ssrq-person003360"
+     "vv": "ssrq-person003360",
+     "rec": "ssrq:person003360",
+     "recname": "Balstal von, Claus"
     }
    ]
   },
@@ -1591,7 +1615,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-f7abba78"
       ]
      ],
-     "vv": "thun-per-f7abba78"
+     "vv": "thun-per-f7abba78",
+     "rec": "thun:per-f7abba78",
+     "recname": "Imer Bogkess"
     },
     {
      "grade": "wahrscheinlich",
@@ -1605,7 +1631,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-cc92012a"
       ]
      ],
-     "vv": "thun-per-cc92012a"
+     "vv": "thun-per-cc92012a",
+     "rec": "thun:per-cc92012a",
+     "recname": "Jmer Bockes"
     }
    ]
   },
@@ -1657,7 +1685,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-f094861f"
       ]
      ],
-     "vv": "thun-per-f094861f"
+     "vv": "thun-per-f094861f",
+     "rec": "thun:per-f094861f",
+     "recname": "Marti Bockeß"
     },
     {
      "grade": "möglich",
@@ -1671,7 +1701,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person091893"
       ]
      ],
-     "vv": "ssrq-person091893"
+     "vv": "ssrq-person091893",
+     "rec": "ssrq:person091893",
+     "recname": "Bogkess, Marti"
     }
    ]
   },
@@ -1826,7 +1858,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person007290"
       ]
      ],
-     "vv": "ssrq-person007290"
+     "vv": "ssrq-person007290",
+     "rec": "ssrq:person007290",
+     "recname": "Bremgarter, Peter"
     }
    ]
   },
@@ -2003,7 +2037,9 @@
        "https://hls-dhs-dss.ch/de/articles/019534/"
       ]
      ],
-     "vv": "hls-019534"
+     "vv": "hls-019534",
+     "rec": "kf:per000893",
+     "recname": "Heinrich von Bubenberg"
     },
     {
      "grade": "wahrscheinlich",
@@ -2017,7 +2053,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person072501"
       ]
      ],
-     "vv": "ssrq-person072501"
+     "vv": "ssrq-person072501",
+     "rec": "ssrq:person072501",
+     "recname": "Bübenberg (KBern)., Heinrich IV. (Hentzman)"
     },
     {
      "grade": "wahrscheinlich",
@@ -2031,7 +2069,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person083298"
       ]
      ],
-     "vv": "ssrq-person083298"
+     "vv": "ssrq-person083298",
+     "rec": "ssrq:person083298",
+     "recname": "von Bübenberg, Heinrich IV."
     },
     {
      "grade": "wahrscheinlich",
@@ -2045,7 +2085,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#qsg-pee0b4628"
       ]
      ],
-     "vv": "qsg-pee0b4628"
+     "vv": "qsg-pee0b4628",
+     "rec": "qsg:pee0b4628",
+     "recname": "Bubenberg, Heinrich von"
     },
     {
      "grade": "wahrscheinlich",
@@ -2059,7 +2101,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-8fda0521"
       ]
      ],
-     "vv": "thun-per-8fda0521"
+     "vv": "thun-per-8fda0521",
+     "rec": "thun:per-8fda0521",
+     "recname": "Heinrich von Buobenberg"
     },
     {
      "grade": "möglich",
@@ -2073,7 +2117,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person007960"
       ]
      ],
-     "vv": "ssrq-person007960"
+     "vv": "ssrq-person007960",
+     "rec": "ssrq:person007960",
+     "recname": "Bübenberg, Heinrich"
     },
     {
      "grade": "möglich",
@@ -2087,7 +2133,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person088358"
       ]
      ],
-     "vv": "ssrq-person088358"
+     "vv": "ssrq-person088358",
+     "rec": "ssrq:person088358",
+     "recname": "Bübenberg, Heinrich"
     },
     {
      "grade": "möglich",
@@ -2101,7 +2149,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person025875"
       ]
      ],
-     "vv": "ssrq-person025875"
+     "vv": "ssrq-person025875",
+     "rec": "ssrq:person025875",
+     "recname": "Heinzmann von Bubenberg"
     },
     {
      "grade": "möglich",
@@ -2115,7 +2165,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person007988"
       ]
      ],
-     "vv": "ssrq-person007988"
+     "vv": "ssrq-person007988",
+     "rec": "ssrq:person007988",
+     "recname": "Bubenbergr von, Heinzmann"
     }
    ]
   },
@@ -2241,7 +2293,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person091227"
       ]
      ],
-     "vv": "ssrq-person091227"
+     "vv": "ssrq-person091227",
+     "rec": "ssrq:person091227",
+     "recname": "Büren, Konrad"
     }
    ]
   },
@@ -2508,7 +2562,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person008285"
       ]
      ],
-     "vv": "ssrq-person008285"
+     "vv": "ssrq-person008285",
+     "rec": "ssrq:person008285",
+     "recname": "Bühler, Ülli"
     },
     {
      "grade": "wahrscheinlich",
@@ -2522,7 +2578,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person096964"
       ]
      ],
-     "vv": "ssrq-person096964"
+     "vv": "ssrq-person096964",
+     "rec": "ssrq:person096964",
+     "recname": "Bühler, Ülli"
     }
    ]
   },
@@ -2582,7 +2640,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-f8dfa7b8"
       ]
      ],
-     "vv": "thun-per-f8dfa7b8"
+     "vv": "thun-per-f8dfa7b8",
+     "rec": "thun:per-f8dfa7b8",
+     "recname": "Dieboltz Spirer"
     }
    ]
   },
@@ -2657,7 +2717,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person013547"
       ]
      ],
-     "vv": "ssrq-person013547"
+     "vv": "ssrq-person013547",
+     "rec": "ssrq:person013547",
+     "recname": "Diesbach, Niclaus"
     },
     {
      "grade": "wahrscheinlich",
@@ -2671,7 +2733,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-4eae6635"
       ]
      ],
-     "vv": "thun-per-4eae6635"
+     "vv": "thun-per-4eae6635",
+     "rec": "thun:per-4eae6635",
+     "recname": "Niclaus von Dießbach"
     },
     {
      "grade": "wahrscheinlich",
@@ -2685,7 +2749,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#qsg-p7ab38288"
       ]
      ],
-     "vv": "qsg-p7ab38288"
+     "vv": "qsg-p7ab38288",
+     "rec": "qsg:p7ab38288",
+     "recname": "Dießbach, Niklaus von"
     },
     {
      "grade": "möglich",
@@ -2699,7 +2765,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person013537"
       ]
      ],
-     "vv": "ssrq-person013537"
+     "vv": "ssrq-person013537",
+     "rec": "ssrq:person013537",
+     "recname": "Diesbach, Clewi"
     },
     {
      "grade": "möglich",
@@ -2713,7 +2781,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-ed202415"
       ]
      ],
-     "vv": "thun-per-ed202415"
+     "vv": "thun-per-ed202415",
+     "rec": "thun:per-ed202415",
+     "recname": "Claus von Diesbach"
     },
     {
      "grade": "möglich",
@@ -3092,7 +3162,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-6cb35bd4"
       ]
      ],
-     "vv": "thun-per-6cb35bd4"
+     "vv": "thun-per-6cb35bd4",
+     "rec": "thun:per-6cb35bd4",
+     "recname": "Anthoni von Erlach"
     },
     {
      "grade": "möglich",
@@ -3196,7 +3268,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-b05e7493"
       ]
      ],
-     "vv": "thun-per-b05e7493"
+     "vv": "thun-per-b05e7493",
+     "rec": "thun:per-b05e7493",
+     "recname": "Hans von Erlach"
     },
     {
      "grade": "möglich",
@@ -3216,7 +3290,9 @@
        "https://hls-dhs-dss.ch/de/articles/016676/"
       ]
      ],
-     "vv": "hls-016676"
+     "vv": "hls-016676",
+     "rec": "ssrq:person015795",
+     "recname": "Erlach, von, Hans"
     },
     {
      "grade": "möglich",
@@ -3230,7 +3306,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person015758"
       ]
      ],
-     "vv": "ssrq-person015758"
+     "vv": "ssrq-person015758",
+     "rec": "ssrq:person015758",
+     "recname": "Erlach (Kt. Bern), Hans von"
     },
     {
      "grade": "möglich",
@@ -3244,7 +3322,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-4252e026"
       ]
      ],
-     "vv": "thun-per-4252e026"
+     "vv": "thun-per-4252e026",
+     "rec": "thun:per-4252e026",
+     "recname": "Hans von Erlach"
     },
     {
      "grade": "möglich",
@@ -3258,7 +3338,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#qsg-pb3d1025e"
       ]
      ],
-     "vv": "qsg-pb3d1025e"
+     "vv": "qsg-pb3d1025e",
+     "rec": "qsg:pb3d1025e",
+     "recname": "Erlach, Iohann von"
     },
     {
      "grade": "möglich",
@@ -3341,7 +3423,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person016032"
       ]
      ],
-     "vv": "ssrq-person016032"
+     "vv": "ssrq-person016032",
+     "rec": "ssrq:person016032",
+     "recname": "Eschler, Heini"
     }
    ]
   },
@@ -3442,7 +3526,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-41f67737"
       ]
      ],
-     "vv": "thun-per-41f67737"
+     "vv": "thun-per-41f67737",
+     "rec": "thun:per-41f67737",
+     "recname": "Hans Oettinger"
     }
    ]
   },
@@ -3479,7 +3565,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-e32d98b1"
       ]
      ],
-     "vv": "thun-per-e32d98b1"
+     "vv": "thun-per-e32d98b1",
+     "rec": "thun:per-e32d98b1",
+     "recname": "Hensli zer Flue"
     },
     {
      "grade": "möglich",
@@ -3493,7 +3581,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-a6407a31"
       ]
      ],
-     "vv": "thun-per-a6407a31"
+     "vv": "thun-per-a6407a31",
+     "rec": "thun:per-a6407a31",
+     "recname": "Hans zur Flue"
     },
     {
      "grade": "möglich",
@@ -3507,7 +3597,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-707d1437"
       ]
      ],
-     "vv": "thun-per-707d1437"
+     "vv": "thun-per-707d1437",
+     "rec": "thun:per-707d1437",
+     "recname": "Hans zer = fluo"
     }
    ]
   },
@@ -3935,7 +4027,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-per028905"
       ]
      ],
-     "vv": "ssrq-per028905"
+     "vv": "ssrq-per028905",
+     "rec": "kf:per028905",
+     "recname": "Hans Gebur"
     }
    ]
   },
@@ -4400,7 +4494,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-f40ec8f4"
       ]
      ],
-     "vv": "thun-per-f40ec8f4"
+     "vv": "thun-per-f40ec8f4",
+     "rec": "thun:per-f40ec8f4",
+     "recname": "Peter von Grijers"
     },
     {
      "grade": "möglich",
@@ -4414,7 +4510,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-f655467a"
       ]
      ],
-     "vv": "thun-per-f655467a"
+     "vv": "thun-per-f655467a",
+     "rec": "thun:per-f655467a",
+     "recname": "Peterman von Gruyers"
     },
     {
      "grade": "möglich",
@@ -4428,7 +4526,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-2b34734e"
       ]
      ],
-     "vv": "thun-per-2b34734e"
+     "vv": "thun-per-2b34734e",
+     "rec": "thun:per-2b34734e",
+     "recname": "Peterman von Greierz"
     },
     {
      "grade": "möglich",
@@ -4442,7 +4542,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person021879"
       ]
      ],
-     "vv": "ssrq-person021879"
+     "vv": "ssrq-person021879",
+     "rec": "ssrq:person021879",
+     "recname": "Greyerz, Petermann"
     },
     {
      "grade": "möglich",
@@ -4456,7 +4558,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person093699"
       ]
      ],
-     "vv": "ssrq-person093699"
+     "vv": "ssrq-person093699",
+     "rec": "ssrq:person093699",
+     "recname": "Greyerz, Petermann"
     },
     {
      "grade": "möglich",
@@ -4470,7 +4574,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person078825"
       ]
      ],
-     "vv": "ssrq-person078825"
+     "vv": "ssrq-person078825",
+     "rec": "ssrq:person078825",
+     "recname": "Gryers, Peterman von"
     },
     {
      "grade": "möglich",
@@ -4484,7 +4590,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person022071"
       ]
      ],
-     "vv": "ssrq-person022071"
+     "vv": "ssrq-person022071",
+     "rec": "ssrq:person022071",
+     "recname": "Grygers, Peter von"
     },
     {
      "grade": "möglich",
@@ -4498,7 +4606,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person073372"
       ]
      ],
-     "vv": "ssrq-person073372"
+     "vv": "ssrq-person073372",
+     "rec": "ssrq:person073372",
+     "recname": "Grüyers, Peter von"
     },
     {
      "grade": "möglich",
@@ -4512,7 +4622,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#qsg-pa132e041"
       ]
      ],
-     "vv": "qsg-pa132e041"
+     "vv": "qsg-pa132e041",
+     "rec": "qsg:pa132e041",
+     "recname": "Greierz, Peter von"
     },
     {
      "grade": "möglich",
@@ -4526,7 +4638,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#qsg-p9c02374a"
       ]
      ],
-     "vv": "qsg-p9c02374a"
+     "vv": "qsg-p9c02374a",
+     "rec": "qsg:p9c02374a",
+     "recname": "Greyers, Peter"
     }
    ]
   },
@@ -4686,7 +4800,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-e2022fed"
       ]
      ],
-     "vv": "thun-per-e2022fed"
+     "vv": "thun-per-e2022fed",
+     "rec": "thun:per-e2022fed",
+     "recname": "Heini Grueber"
     },
     {
      "grade": "möglich",
@@ -4700,7 +4816,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person022316"
       ]
      ],
-     "vv": "ssrq-person022316"
+     "vv": "ssrq-person022316",
+     "rec": "ssrq:person022316",
+     "recname": "Gruber, Heinrich"
     },
     {
      "grade": "möglich",
@@ -4714,7 +4832,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-26bf472b"
       ]
      ],
-     "vv": "thun-per-26bf472b"
+     "vv": "thun-per-26bf472b",
+     "rec": "thun:per-26bf472b",
+     "recname": "Heintzman Gruber"
     }
    ]
   },
@@ -5091,7 +5211,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person023693"
       ]
      ],
-     "vv": "ssrq-person023693"
+     "vv": "ssrq-person023693",
+     "rec": "ssrq:person023693",
+     "recname": "Halten von, Peter-mann von"
     },
     {
      "grade": "möglich",
@@ -5105,7 +5227,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-78318597"
       ]
      ],
-     "vv": "thun-per-78318597"
+     "vv": "thun-per-78318597",
+     "rec": "thun:per-78318597",
+     "recname": "Peter zer Halten"
     },
     {
      "grade": "möglich",
@@ -5119,7 +5243,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-0ca71f51"
       ]
      ],
-     "vv": "thun-per-0ca71f51"
+     "vv": "thun-per-0ca71f51",
+     "rec": "thun:per-0ca71f51",
+     "recname": "Peters selgen zer Halten"
     }
    ]
   },
@@ -5291,7 +5417,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-8576c48c"
       ]
      ],
-     "vv": "thun-per-8576c48c"
+     "vv": "thun-per-8576c48c",
+     "rec": "thun:per-8576c48c",
+     "recname": "Clewi Hanas"
     }
    ]
   },
@@ -5673,7 +5801,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person026438"
       ]
      ],
-     "vv": "ssrq-person026438"
+     "vv": "ssrq-person026438",
+     "rec": "ssrq:person026438",
+     "recname": "Hermans, Hensli"
     },
     {
      "grade": "möglich",
@@ -5687,7 +5817,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person026407"
       ]
      ],
-     "vv": "ssrq-person026407"
+     "vv": "ssrq-person026407",
+     "rec": "ssrq:person026407",
+     "recname": "Hermann, Hans"
     }
    ]
   },
@@ -6335,7 +6467,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person088773"
       ]
      ],
-     "vv": "ssrq-person088773"
+     "vv": "ssrq-person088773",
+     "rec": "ssrq:person088773",
+     "recname": "Jordi, Hensli"
     }
    ]
   },
@@ -6845,7 +6979,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person053346"
       ]
      ],
-     "vv": "ssrq-person053346"
+     "vv": "ssrq-person053346",
+     "rec": "ssrq:person053346",
+     "recname": "Schmid, Clewi"
     },
     {
      "grade": "möglich",
@@ -6859,7 +6995,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person100661"
       ]
      ],
-     "vv": "ssrq-person100661"
+     "vv": "ssrq-person100661",
+     "rec": "ssrq:person100661",
+     "recname": "Schmid, Clewi"
     }
    ]
   },
@@ -7397,7 +7535,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person070137"
       ]
      ],
-     "vv": "ssrq-person070137"
+     "vv": "ssrq-person070137",
+     "rec": "ssrq:person070137",
+     "recname": "Kuttler, Hans"
     },
     {
      "grade": "möglich",
@@ -7411,7 +7551,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person035120"
       ]
      ],
-     "vv": "ssrq-person035120"
+     "vv": "ssrq-person035120",
+     "rec": "ssrq:person035120",
+     "recname": "Kuttler, Hans"
     }
    ]
   },
@@ -7961,7 +8103,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person087917"
       ]
      ],
-     "vv": "ssrq-person087917"
+     "vv": "ssrq-person087917",
+     "rec": "ssrq:person087917",
+     "recname": "Luzern, Hans"
     }
    ]
   },
@@ -8101,7 +8245,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person039529"
       ]
      ],
-     "vv": "ssrq-person039529"
+     "vv": "ssrq-person039529",
+     "rec": "ssrq:person039529",
+     "recname": "Matter, Entz"
     },
     {
      "grade": "möglich",
@@ -8115,7 +8261,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person039532"
       ]
      ],
-     "vv": "ssrq-person039532"
+     "vv": "ssrq-person039532",
+     "rec": "ssrq:person039532",
+     "recname": "Matter, Entz, Heinrich"
     }
    ]
   },
@@ -8178,7 +8326,9 @@
        "https://hls-dhs-dss.ch/de/articles/016684/"
       ]
      ],
-     "vv": "hls-016684"
+     "vv": "hls-016684",
+     "rec": "kf:per015146",
+     "recname": "Heinrich Matter"
     }
    ]
   },
@@ -8489,7 +8639,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person070474"
       ]
      ],
-     "vv": "ssrq-person070474"
+     "vv": "ssrq-person070474",
+     "rec": "ssrq:person070474",
+     "recname": "Müller, Michel"
     },
     {
      "grade": "möglich",
@@ -8503,7 +8655,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person092431"
       ]
      ],
-     "vv": "ssrq-person092431"
+     "vv": "ssrq-person092431",
+     "rec": "ssrq:person092431",
+     "recname": "Müller, Michel"
     }
    ]
   },
@@ -8666,7 +8820,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-bc45a5d4"
       ]
      ],
-     "vv": "thun-per-bc45a5d4"
+     "vv": "thun-per-bc45a5d4",
+     "rec": "thun:per-bc45a5d4",
+     "recname": "von Mulinon"
     },
     {
      "grade": "möglich",
@@ -8720,7 +8876,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-bc45a5d4"
       ]
      ],
-     "vv": "thun-per-bc45a5d4"
+     "vv": "thun-per-bc45a5d4",
+     "rec": "thun:per-bc45a5d4",
+     "recname": "von Mulinon"
     },
     {
      "grade": "möglich",
@@ -8853,7 +9011,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person026460"
       ]
      ],
-     "vv": "ssrq-person026460"
+     "vv": "ssrq-person026460",
+     "rec": "ssrq:person026460",
+     "recname": "herr Niclaus von"
     }
    ]
   },
@@ -8887,7 +9047,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person026460"
       ]
      ],
-     "vv": "ssrq-person026460"
+     "vv": "ssrq-person026460",
+     "rec": "ssrq:person026460",
+     "recname": "herr Niclaus von"
     }
    ]
   },
@@ -9023,7 +9185,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-per000800"
       ]
      ],
-     "vv": "ssrq-per000800"
+     "vv": "ssrq-per000800",
+     "rec": "ssrq:person100079",
+     "recname": "Oswald, Hans"
     }
    ]
   },
@@ -9094,7 +9258,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-1e02c708"
       ]
      ],
-     "vv": "thun-per-1e02c708"
+     "vv": "thun-per-1e02c708",
+     "rec": "thun:per-1e02c708",
+     "recname": "meistr Peter"
     }
    ]
   },
@@ -9473,7 +9639,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-d0aec7cb"
       ]
      ],
-     "vv": "thun-per-d0aec7cb"
+     "vv": "thun-per-d0aec7cb",
+     "rec": "thun:per-d0aec7cb",
+     "recname": "von Raron"
     },
     {
      "grade": "möglich",
@@ -9843,7 +10011,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-a60a8957"
       ]
      ],
-     "vv": "thun-per-a60a8957"
+     "vv": "thun-per-a60a8957",
+     "rec": "thun:per-a60a8957",
+     "recname": "Hensli Rubi"
     }
    ]
   },
@@ -10350,7 +10520,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person052530"
       ]
      ],
-     "vv": "ssrq-person052530"
+     "vv": "ssrq-person052530",
+     "rec": "ssrq:person052530",
+     "recname": "Scharnachtal von, Franz, Junker"
     },
     {
      "grade": "sicher",
@@ -10364,7 +10536,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-4a9f940c"
       ]
      ],
-     "vv": "thun-per-4a9f940c"
+     "vv": "thun-per-4a9f940c",
+     "rec": "thun:per-4a9f940c",
+     "recname": "Frantzen von Scharnachtal"
     },
     {
      "grade": "wahrscheinlich",
@@ -10380,7 +10554,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-per000586"
       ]
      ],
-     "vv": "ssrq-per000586"
+     "vv": "ssrq-per000586",
+     "rec": "ssrq:person017982",
+     "recname": "Franz von Scharnachtal"
     },
     {
      "grade": "möglich",
@@ -10394,7 +10570,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person052537"
       ]
      ],
-     "vv": "ssrq-person052537"
+     "vv": "ssrq-person052537",
+     "rec": "ssrq:person052537",
+     "recname": "Scharnachtal, Franz"
     },
     {
      "grade": "möglich",
@@ -10408,7 +10586,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-e739803d"
       ]
      ],
-     "vv": "thun-per-e739803d"
+     "vv": "thun-per-e739803d",
+     "rec": "thun:per-e739803d",
+     "recname": "Frantz von Scharnachtal"
     },
     {
      "grade": "möglich",
@@ -10539,7 +10719,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person052517"
       ]
      ],
-     "vv": "ssrq-person052517"
+     "vv": "ssrq-person052517",
+     "rec": "ssrq:person052517",
+     "recname": "Scharnachtal, Heinzman von"
     },
     {
      "grade": "wahrscheinlich",
@@ -10553,7 +10735,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-fa480912"
       ]
      ],
-     "vv": "thun-per-fa480912"
+     "vv": "thun-per-fa480912",
+     "rec": "thun:per-fa480912",
+     "recname": "Heintzman von Scharnachtal"
     },
     {
      "grade": "möglich",
@@ -10567,7 +10751,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-26bfe28e"
       ]
      ],
-     "vv": "thun-per-26bfe28e"
+     "vv": "thun-per-26bfe28e",
+     "rec": "thun:per-26bfe28e",
+     "recname": "Heintzman von Scharnachtal"
     },
     {
      "grade": "möglich",
@@ -10581,7 +10767,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person052516"
       ]
      ],
-     "vv": "ssrq-person052516"
+     "vv": "ssrq-person052516",
+     "rec": "ssrq:person052516",
+     "recname": "Scharnachtal, Heinzmann"
     },
     {
      "grade": "möglich",
@@ -10595,7 +10783,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person100607"
       ]
      ],
-     "vv": "ssrq-person100607"
+     "vv": "ssrq-person100607",
+     "rec": "ssrq:person100607",
+     "recname": "Scharnachtal, Heinzmann"
     },
     {
      "grade": "möglich",
@@ -10609,7 +10799,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-dd5e5a38"
       ]
      ],
-     "vv": "thun-per-dd5e5a38"
+     "vv": "thun-per-dd5e5a38",
+     "rec": "thun:per-dd5e5a38",
+     "recname": "Heinrich von Scharnachtal"
     },
     {
      "grade": "möglich",
@@ -10623,7 +10815,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person088367"
       ]
      ],
-     "vv": "ssrq-person088367"
+     "vv": "ssrq-person088367",
+     "rec": "ssrq:person088367",
+     "recname": "Scharnachtal, Heinrich"
     },
     {
      "grade": "möglich",
@@ -10637,7 +10831,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person052515"
       ]
      ],
-     "vv": "ssrq-person052515"
+     "vv": "ssrq-person052515",
+     "rec": "ssrq:person052515",
+     "recname": "Scharnachtal, Heinrich"
     },
     {
      "grade": "möglich",
@@ -11069,7 +11265,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person088777"
       ]
      ],
-     "vv": "ssrq-person088777"
+     "vv": "ssrq-person088777",
+     "rec": "ssrq:person088777",
+     "recname": "Schilling, Hensli"
     },
     {
      "grade": "wahrscheinlich",
@@ -11083,7 +11281,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-799db8e6"
       ]
      ],
-     "vv": "thun-per-799db8e6"
+     "vv": "thun-per-799db8e6",
+     "rec": "thun:per-799db8e6",
+     "recname": "Hensli Schilling"
     },
     {
      "grade": "möglich",
@@ -11097,7 +11297,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-0f2fc94e"
       ]
      ],
-     "vv": "thun-per-0f2fc94e"
+     "vv": "thun-per-0f2fc94e",
+     "rec": "thun:per-0f2fc94e",
+     "recname": "Hans Schilling"
     },
     {
      "grade": "möglich",
@@ -11111,7 +11313,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#qsg-pbc52f3f1"
       ]
      ],
-     "vv": "qsg-pbc52f3f1"
+     "vv": "qsg-pbc52f3f1",
+     "rec": "qsg:pbc52f3f1",
+     "recname": "Schilling, Johan —"
     }
    ]
   },
@@ -11241,7 +11445,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person052994"
       ]
      ],
-     "vv": "ssrq-person052994"
+     "vv": "ssrq-person052994",
+     "rec": "ssrq:person052994",
+     "recname": "Schilling, Cüno"
     }
    ]
   },
@@ -11635,7 +11841,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-43cfa94b"
       ]
      ],
-     "vv": "thun-per-43cfa94b"
+     "vv": "thun-per-43cfa94b",
+     "rec": "thun:per-43cfa94b",
+     "recname": "Heinrich Schwab"
     }
    ]
   },
@@ -11792,7 +12000,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-19d991fb"
       ]
      ],
-     "vv": "thun-per-19d991fb"
+     "vv": "thun-per-19d991fb",
+     "rec": "thun:per-19d991fb",
+     "recname": "Peter Seiler"
     },
     {
      "grade": "möglich",
@@ -11806,7 +12016,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-b35d5ff2"
       ]
      ],
-     "vv": "thun-per-b35d5ff2"
+     "vv": "thun-per-b35d5ff2",
+     "rec": "thun:per-b35d5ff2",
+     "recname": "Peter seiler"
     }
    ]
   },
@@ -11999,7 +12211,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person100867"
       ]
      ],
-     "vv": "ssrq-person100867"
+     "vv": "ssrq-person100867",
+     "rec": "ssrq:person100867",
+     "recname": "Spiess, Hans"
     }
    ]
   },
@@ -12083,7 +12297,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-948a8995"
       ]
      ],
-     "vv": "thun-per-948a8995"
+     "vv": "thun-per-948a8995",
+     "rec": "thun:per-948a8995",
+     "recname": "Schultheis von Spietz"
     }
    ]
   },
@@ -12780,7 +12996,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person087418"
       ]
      ],
-     "vv": "ssrq-person087418"
+     "vv": "ssrq-person087418",
+     "rec": "ssrq:person087418",
+     "recname": "Sunggi, Hans"
     },
     {
      "grade": "wahrscheinlich",
@@ -12794,7 +13012,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-fa95bc4f"
       ]
      ],
-     "vv": "thun-per-fa95bc4f"
+     "vv": "thun-per-fa95bc4f",
+     "rec": "thun:per-fa95bc4f",
+     "recname": "Hanns Sunggin"
     },
     {
      "grade": "wahrscheinlich",
@@ -12808,7 +13028,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person088778"
       ]
      ],
-     "vv": "ssrq-person088778"
+     "vv": "ssrq-person088778",
+     "rec": "ssrq:person088778",
+     "recname": "Sunggi, Hensli"
     }
    ]
   },
@@ -12929,7 +13151,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person055869"
       ]
      ],
-     "vv": "ssrq-person055869"
+     "vv": "ssrq-person055869",
+     "rec": "ssrq:person055869",
+     "recname": "Seftingen, Anton"
     }
    ]
   },
@@ -13126,7 +13350,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person082589"
       ]
      ],
-     "vv": "ssrq-person082589"
+     "vv": "ssrq-person082589",
+     "rec": "ssrq:person082589",
+     "recname": "Tenler, Peter"
     },
     {
      "grade": "möglich",
@@ -13140,7 +13366,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-98991498"
       ]
      ],
-     "vv": "thun-per-98991498"
+     "vv": "thun-per-98991498",
+     "rec": "thun:per-98991498",
+     "recname": "Peter Tentler"
     }
    ]
   },
@@ -13310,7 +13538,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-e219019a"
       ]
      ],
-     "vv": "thun-per-e219019a"
+     "vv": "thun-per-e219019a",
+     "rec": "thun:per-e219019a",
+     "recname": "Hans Torman"
     },
     {
      "grade": "möglich",
@@ -13324,7 +13554,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person060022"
       ]
      ],
-     "vv": "ssrq-person060022"
+     "vv": "ssrq-person060022",
+     "rec": "ssrq:person060022",
+     "recname": "Torman, Hans"
     },
     {
      "grade": "möglich",
@@ -14078,7 +14310,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-3076b6aa"
       ]
      ],
-     "vv": "thun-per-3076b6aa"
+     "vv": "thun-per-3076b6aa",
+     "rec": "thun:per-3076b6aa",
+     "recname": "Heini Vischer"
     }
    ]
   },
@@ -14194,7 +14428,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person060988"
       ]
      ],
-     "vv": "ssrq-person060988"
+     "vv": "ssrq-person060988",
+     "rec": "ssrq:person060988",
+     "recname": "Wabern, Peter von"
     },
     {
      "grade": "möglich",
@@ -14208,7 +14444,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person060989"
       ]
      ],
-     "vv": "ssrq-person060989"
+     "vv": "ssrq-person060989",
+     "rec": "ssrq:person060989",
+     "recname": "Wabern, Peter von, des Rats zu Bern"
     },
     {
      "grade": "möglich",
@@ -14334,7 +14572,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-per027246"
       ]
      ],
-     "vv": "ssrq-per027246"
+     "vv": "ssrq-per027246",
+     "rec": "kf:per027246",
+     "recname": "Niklaus von Wattenwyl"
     },
     {
      "grade": "wahrscheinlich",
@@ -14354,7 +14594,9 @@
        "https://hls-dhs-dss.ch/de/articles/049136/"
       ]
      ],
-     "vv": "hls-049136"
+     "vv": "hls-049136",
+     "rec": "thun:per-6771d749",
+     "recname": "Niclaus von Wattenwil"
     },
     {
      "grade": "wahrscheinlich",
@@ -14368,7 +14610,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person092715"
       ]
      ],
-     "vv": "ssrq-person092715"
+     "vv": "ssrq-person092715",
+     "rec": "ssrq:person092715",
+     "recname": "Wattenwil, Niclaus"
     },
     {
      "grade": "wahrscheinlich",
@@ -14382,7 +14626,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person061924"
       ]
      ],
-     "vv": "ssrq-person061924"
+     "vv": "ssrq-person061924",
+     "rec": "ssrq:person061924",
+     "recname": "Wattenwil, Nicolaus von"
     },
     {
      "grade": "wahrscheinlich",
@@ -14396,7 +14642,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person061901"
       ]
      ],
-     "vv": "ssrq-person061901"
+     "vv": "ssrq-person061901",
+     "rec": "ssrq:person061901",
+     "recname": "Wattenwyl, Nicolaus"
     },
     {
      "grade": "möglich",
@@ -14465,7 +14713,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-fcfd913a"
       ]
      ],
-     "vv": "thun-per-fcfd913a"
+     "vv": "thun-per-fcfd913a",
+     "rec": "thun:per-fcfd913a",
+     "recname": "Heinin von Wattenwil"
     },
     {
      "grade": "möglich",
@@ -14479,7 +14729,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-c5dcdb60"
       ]
      ],
-     "vv": "thun-per-c5dcdb60"
+     "vv": "thun-per-c5dcdb60",
+     "rec": "thun:per-c5dcdb60",
+     "recname": "Heini von Wattenwil"
     },
     {
      "grade": "möglich",
@@ -14493,7 +14745,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-e25d098f"
       ]
      ],
-     "vv": "thun-per-e25d098f"
+     "vv": "thun-per-e25d098f",
+     "rec": "thun:per-e25d098f",
+     "recname": "Heini von Wattenwil"
     },
     {
      "grade": "möglich",
@@ -14542,7 +14796,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-3ca4b0d3"
       ]
      ],
-     "vv": "thun-per-3ca4b0d3"
+     "vv": "thun-per-3ca4b0d3",
+     "rec": "thun:per-3ca4b0d3",
+     "recname": "von Wattenwil"
     },
     {
      "grade": "möglich",
@@ -14604,7 +14860,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-f1fb7578"
       ]
      ],
-     "vv": "thun-per-f1fb7578"
+     "vv": "thun-per-f1fb7578",
+     "rec": "thun:per-f1fb7578",
+     "recname": "Clewi Webers"
     },
     {
      "grade": "möglich",
@@ -14618,7 +14876,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-33306e8b"
       ]
      ],
-     "vv": "thun-per-33306e8b"
+     "vv": "thun-per-33306e8b",
+     "rec": "thun:per-33306e8b",
+     "recname": "Clewi Waeber"
     },
     {
      "grade": "möglich",
@@ -14632,7 +14892,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#qsg-p27b10cfa"
       ]
      ],
-     "vv": "qsg-p27b10cfa"
+     "vv": "qsg-p27b10cfa",
+     "rec": "qsg:p27b10cfa",
+     "recname": "Weber, Nicolaus"
     }
    ]
   },
@@ -14684,7 +14946,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-b66901c7"
       ]
      ],
-     "vv": "thun-per-b66901c7"
+     "vv": "thun-per-b66901c7",
+     "rec": "thun:per-b66901c7",
+     "recname": "Heini webers"
     },
     {
      "grade": "möglich",
@@ -14698,7 +14962,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-56fe9950"
       ]
      ],
-     "vv": "thun-per-56fe9950"
+     "vv": "thun-per-56fe9950",
+     "rec": "thun:per-56fe9950",
+     "recname": "Heinrichen Weber"
     },
     {
      "grade": "möglich",
@@ -14712,7 +14978,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-51ac569c"
       ]
      ],
-     "vv": "thun-per-51ac569c"
+     "vv": "thun-per-51ac569c",
+     "rec": "thun:per-51ac569c",
+     "recname": "Heini Weber"
     }
    ]
   },
@@ -14822,7 +15090,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person065074"
       ]
      ],
-     "vv": "ssrq-person065074"
+     "vv": "ssrq-person065074",
+     "rec": "ssrq:person065074",
+     "recname": "Wentschatz, Bernhard"
     },
     {
      "grade": "wahrscheinlich",
@@ -14836,7 +15106,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person065007"
       ]
      ],
-     "vv": "ssrq-person065007"
+     "vv": "ssrq-person065007",
+     "rec": "ssrq:person065007",
+     "recname": "Wentschatz, Bernhart"
     },
     {
      "grade": "möglich",
@@ -14850,7 +15122,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person076393"
       ]
      ],
-     "vv": "ssrq-person076393"
+     "vv": "ssrq-person076393",
+     "rec": "ssrq:person076393",
+     "recname": "Wentlchatz, Bernhart"
     }
    ]
   },
@@ -15012,7 +15286,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-0439adb0"
       ]
      ],
-     "vv": "thun-per-0439adb0"
+     "vv": "thun-per-0439adb0",
+     "rec": "thun:per-0439adb0",
+     "recname": "Hensli Wisen"
     }
    ]
   },
@@ -15436,7 +15712,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-ce55663e"
       ]
      ],
-     "vv": "thun-per-ce55663e"
+     "vv": "thun-per-ce55663e",
+     "rec": "thun:per-ce55663e",
+     "recname": "Hensli Zender"
     }
    ]
   },
@@ -15531,7 +15809,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-79833f7a"
       ]
      ],
-     "vv": "thun-per-79833f7a"
+     "vv": "thun-per-79833f7a",
+     "rec": "thun:per-79833f7a",
+     "recname": "Uellin Zender"
     }
    ]
   },
@@ -15601,7 +15881,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-d153b597"
       ]
      ],
-     "vv": "thun-per-d153b597"
+     "vv": "thun-per-d153b597",
+     "rec": "thun:per-d153b597",
+     "recname": "Hensli Ziegler"
     },
     {
      "grade": "möglich",
@@ -15615,7 +15897,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#qsg-pc163cbce"
       ]
      ],
-     "vv": "qsg-pc163cbce"
+     "vv": "qsg-pc163cbce",
+     "rec": "qsg:pc163cbce",
+     "recname": "Ziegler, Hans"
     }
    ]
   },
@@ -15730,7 +16014,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-491dd7d1"
       ]
      ],
-     "vv": "thun-per-491dd7d1"
+     "vv": "thun-per-491dd7d1",
+     "rec": "thun:per-491dd7d1",
+     "recname": "Peter Zieglers"
     }
    ]
   },
@@ -15776,7 +16062,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person067775"
       ]
      ],
-     "vv": "ssrq-person067775"
+     "vv": "ssrq-person067775",
+     "rec": "ssrq:person067775",
+     "recname": "Zigerli, Rudolf"
     },
     {
      "grade": "wahrscheinlich",
@@ -15790,7 +16078,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person094282"
       ]
      ],
-     "vv": "ssrq-person094282"
+     "vv": "ssrq-person094282",
+     "rec": "ssrq:person094282",
+     "recname": "Zigerli, Rudolf"
     },
     {
      "grade": "wahrscheinlich",
@@ -15804,7 +16094,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person094221"
       ]
      ],
-     "vv": "ssrq-person094221"
+     "vv": "ssrq-person094221",
+     "rec": "ssrq:person094221",
+     "recname": "Zigerli, Rudolf"
     }
    ]
   },
@@ -15878,7 +16170,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#thun-per-43532c79"
       ]
      ],
-     "vv": "thun-per-43532c79"
+     "vv": "thun-per-43532c79",
+     "rec": "thun:per-43532c79",
+     "recname": "Hanns Zimerman"
     },
     {
      "grade": "möglich",
@@ -15892,7 +16186,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person101641"
       ]
      ],
-     "vv": "ssrq-person101641"
+     "vv": "ssrq-person101641",
+     "rec": "ssrq:person101641",
+     "recname": "Zimmermann (Zimberman), Hensli"
     },
     {
      "grade": "möglich",
@@ -15906,7 +16202,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person103415"
       ]
      ],
-     "vv": "ssrq-person103415"
+     "vv": "ssrq-person103415",
+     "rec": "ssrq:person103415",
+     "recname": "Zimmermann, Hans"
     },
     {
      "grade": "möglich",
@@ -15920,7 +16218,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person067870"
       ]
      ],
-     "vv": "ssrq-person067870"
+     "vv": "ssrq-person067870",
+     "rec": "ssrq:person067870",
+     "recname": "Zimmermann (Zimmerman), Hans Zimmermann"
     },
     {
      "grade": "möglich",
@@ -15934,7 +16234,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person101643"
       ]
      ],
-     "vv": "ssrq-person101643"
+     "vv": "ssrq-person101643",
+     "rec": "ssrq:person101643",
+     "recname": "Zimmermann (Zimberman), Hensli"
     },
     {
      "grade": "möglich",
@@ -15948,7 +16250,9 @@
        "https://thodel.github.io/vernetzte-vormoderne/person.html#ssrq-person024326"
       ]
      ],
-     "vv": "ssrq-person024326"
+     "vv": "ssrq-person024326",
+     "rec": "ssrq:person024326",
+     "recname": "Hans Zimmermann"
     }
    ]
   },

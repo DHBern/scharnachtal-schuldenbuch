@@ -12,7 +12,7 @@ def link(k,g,why):
     if k.startswith('HLS'):
         h=next(h for h in C.HLS if 'HLS'+h['id']==k); return dict(grade='möglich' if g=='familie' else g,fam=g=='familie',label=h['title']+(' (Familie)' if g=='familie' else ''),src='HLS',why=why,ids=dict(hls=h['id']),url=[['HLS',HL%h['id']]])
     j=C.J[k]; u=[['Vernetzte Vormoderne',VV+k]]+([['HLS',HL%j['ids']['hls']]] if 'hls' in j['ids'] else [])
-    return dict(grade=g,label=j['label']+(f" {j['years'][0]}–{j['years'][1]}" if j['years'] else ''),src=', '.join(C.REC[m]['source'].upper() if C.REC[m]['source'] in('ssrq','kf','qsg','sg') else {'thun':'Thuner Missiven','turm':'Turmbücher','bullinger':'Bullinger'}[C.REC[m]['source']] for m in dict((C.REC[m]['source'],m) for m in j['members']).values()),why=why,ids={s:v for s,v in j['ids'].items() if s in('hls','ssrq','gnd','wikidata')},url=u,vv=k)
+    return dict(grade=g,label=j['label']+(f" {j['years'][0]}–{j['years'][1]}" if j['years'] else ''),src=', '.join(C.REC[m]['source'].upper() if C.REC[m]['source'] in('ssrq','kf','qsg','sg') else {'thun':'Thuner Missiven','turm':'Turmbücher','bullinger':'Bullinger'}[C.REC[m]['source']] for m in dict((C.REC[m]['source'],m) for m in j['members']).values()),why=why,ids={s:v for s,v in j['ids'].items() if s in('hls','ssrq','gnd','wikidata')},url=u,vv=k,rec=j['members'][0],recname=C.REC[j['members'][0]]['name'])
 FO={t['key']:next((s['folio'] for s in t['sides'] if s['side']=='right'),'') for t in map(json.loads,open('text.jsonl'))}; FO.update(FIX.get('blatt',{}))
 wo=lambda i:f"DQ {i[:3]} "+(f'Blatt {FO[i[:7]]}' if FO.get(i[:7]) else f'Aufnahme {int(i[4:7])}')
 SURE={'Unspunnen':'008459','Thunersee':'008647','Lombardei':'007079','Interlaken':'000336'}  # read by hand
