@@ -1,0 +1,17 @@
+Unten steht ein Teil des Schuldenbuchs eines Herrn von Scharnachtal (Oberhofen am Thunersee, StABE DQ 336 und DQ 337, Einträge etwa 1416–1431), berndeutsch, in der Ich-Form des Besitzers («ich», «mir»). Sein Bruder («min bruoder») ist der andere der Brüder Heinzmann und Franz von Scharnachtal. Eine Doppelseite trägt eine Blattnummer; links steht meist die Schuld oder Abrechnung, rechts gegenüber die Gegenrechnung («Dar an hat er mir gewert», «Har an gab ich im»). Runde Klammern im Text sind aufgelöste Abkürzungen, ~~…~~ Gestrichenes, ^…^ Nachgetragenes. Geld: lb = Pfund (20 ß), ß = Schilling (12 d), d = Pfennig, pll/plapphart = Plappart, guldin, schilt; ◃ ist ein Zeichen nach Zahlen, sehr wahrscheinlich für «Schilt» (Goldmünze). «an» zwischen zwei Beträgen heisst «weniger» (xv lb an v ß = 14 lb 15 ß). ɉ am Ende einer Zahl zieht eine halbe Einheit ab (iiɉ = 2½, iiiɉ = 3½, xxvɉ = 25½: die letzte Einheit zählt halb; vj = 6 ohne Strich).
+
+Erschliesse jeden Eintrag. Antworte nur mit JSON: einer Liste mit genau einem Objekt je Eintrag, in der Reihenfolge des Textes:
+
+{"id": "336_010_L1",
+ "titel": "höchstens 8 Wörter, heutiges Deutsch, z. B. «Abrechnung mit Sunggi»",
+ "regest": "ein bis drei Sätze in heutigem Deutsch (Schweizer Rechtschreibung, ss statt ß) in der dritten Person («Der Schreiber …»), mit den Beträgen in arabischen Ziffern; nichts, was nicht dasteht. Unsicheres mit «wohl» oder «(?)».",
+ "art": "schuld an ihn | schuld von ihm | abrechnung | zahlung an ihn | zahlung von ihm | kauf | lohn | zins | leihe | zehrung | verzeichnis | notiz",
+ "personen": [{"s": "Wortlaut im Text, genau wie er dasteht, in einer Zeile", "n": "normalisierter Name, z. B. «Peter Bremgarter»", "rolle": "gegenpartei | zahler | empfänger | arbeiter | händler | genannt", "zusatz": "Beruf, Amt, Verwandtschaft oder Herkunft, wenn genannt, sonst weglassen"}],
+ "orte": [{"s": "Wortlaut", "n": "heutiger Name; unsicher: mit (?)"}],
+ "datum": {"s": "Wortlaut der Datierung", "jahr": 1426, "jahr_wie": "genannt | erschlossen", "fest": "11-11 oder ostern+49 (fester Tag als Monat-Tag, beweglicher als Abstand zu Ostern)", "bezug": "am | vorabend | vor | nach", "wochentag": 0-6 für Montag–Sonntag, nur wenn genannt},
+ "betraege": [{"s": "Wortlaut", "w": "arabisch, z. B. «14 lb 15 ß»"}],
+ "waren": ["Wein", "Hafer", …],
+ "gegenkonto": "id des Eintrags auf der gegenüberliegenden Seite, zu dem dieser die Gegenrechnung ist, sonst weglassen",
+ "worte": [{"w": "erklärungsbedürftiges Wort, wie es dasteht", "e": "kurze Erklärung"}]}
+
+Regeln: Personen auch dann, wenn sie nur mit Vorname, Beruf oder Amt genannt sind («der schuomacher ze Wilderswil», «min bruoder», «der probst von Inderlappen»), jede Person je Eintrag einmal; der Schreiber selbst nicht. Wird die Gegenpartei nur mit «im», «er» weitergeführt und steht sie im gegenüberliegenden oder vorangehenden Eintrag, nimm sie mit "s": "" auf. Wer gleich heisst und derselbe ist, bekommt überall denselben normalisierten Namen. Familiennamen in der Form des Textes, behutsam vereinheitlicht (Loeuw, Kleinch, Zender); Vornamen modern (Peter, Hans, Heini, Hensli, Ulli bleiben als Rufnamen). Herkunftsangaben in Personennamen («von Bach») sind keine Orte, ausser der Ort ist gemeint. Heilige und Feste sind weder Personen noch Orte. Jahr nur «genannt», wenn es im Eintrag steht; «erschlossen», wenn es aus dem Eintrag gegenüber sicher folgt; sonst datum weglassen oder ohne jahr. Leere Felder weglassen. Beim Verzeichnis (index) genügen titel, regest (ein Satz), art und personen.
