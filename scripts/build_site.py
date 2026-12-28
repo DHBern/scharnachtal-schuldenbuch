@@ -112,6 +112,7 @@ def main():
         rows_ = {}
         for n, l in enumerate(g["lines"], 1):
             b = l["b"]
+            if len(b) > 4: b = [b[round(i * (len(b) - 1) / 3)] for i in range(4)]  # four points draw the line; all of them are two thirds of the file
             if len(b) >= 2: rows_[n] = [round(v / w * 1e4) for p in [(x, y - 78) for x, y in b] + [(x, y + 28) for x, y in reversed(b)] for v in p]
         O.append(dict(k=k, v=k[:3], p=int(k[4:]), f=r.get("blatt"), note=r.get("note"), sides=sides, rows=rows_, old={n: l["t"] for n, l in enumerate(g["lines"], 1) if l["t"].strip()}))
     keep = lambda L: [{q: v for q, v in r.items() if v not in (None, [], "")} for r in L]
