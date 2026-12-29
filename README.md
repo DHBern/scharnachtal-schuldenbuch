@@ -8,6 +8,7 @@ Schuld- und Rechenbuch eines Herrn von Scharnachtal, Oberhofen am Thunersee, 141
 | `data/text.jsonl` | Text je Aufnahme, Seite, Eintrag und Zeile, mit Blattzahl |
 | `data/entries.jsonl` | Einträge: Titel, Regest, Art, Datum, Beträge, Waren, erklärte Wörter |
 | `data/register.json` | Personen und Orte mit Nennungen und Verknüpfungen |
+| `data/relations.jsonl` | wer schuldet wem, wer gibt wem, je Eintrag (`S` = Schreiber; drei Durchgänge, `unsicher` ohne Mehrheit) |
 | `data/lines.jsonl` | Lage der Zeilen auf dem Bild |
 | `prompts/` | Anweisungen für Lesung und Erschliessung |
 | `scripts/build_site.py` | baut `site/data/` aus `data/` (nur Standardbibliothek) |

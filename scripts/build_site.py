@@ -3,6 +3,7 @@
 text.jsonl      the reading (Claude Opus 5.6), per opening: sides, folio, entries, lines
 entries.jsonl   per entry: title, regest, kind, persons, places, date, amounts
 register.json   persons and places with their mentions and links
+relations.jsonl who owes and who gives, per entry; S is the writer; «unsicher» where fewer than two of three passes agree or the text leaves the direction open
 lines.jsonl     baselines of the line finder (Transkribus) and, where there is one, the transcription of 2019
 """
 import html, json, re, unicodedata
@@ -115,8 +116,10 @@ def main():
             if len(b) > 4: b = [b[round(i * (len(b) - 1) / 3)] for i in range(4)]  # four points draw the line; all of them are two thirds of the file
             if len(b) >= 2: rows_[n] = [round(v / w * 1e4) for p in [(x, y - 78) for x, y in b] + [(x, y + 28) for x, y in reversed(b)] for v in p]
         O.append(dict(k=k, v=k[:3], p=int(k[4:]), f=r.get("blatt"), note=r.get("note"), sides=sides, rows=rows_, old={n: l["t"] for n, l in enumerate(g["lines"], 1) if l["t"].strip()}))
+    A = ["schuld", "gabe", "buerge"]
+    net = [[b["id"], A.index(b["art"]), b["von"], b["an"], b.get("w") or 0, b.get("wofuer") or 0, b.get("fuer") or 0, int(bool(b.get("unsicher")))] for b in rows("relations.jsonl")]
     keep = lambda L: [{q: v for q, v in r.items() if v not in (None, [], "")} for r in L]
     (R / "site/data").mkdir(exist_ok=True, parents=True)
-    (R / "site/data/book.json").write_text(json.dumps(dict(openings=O, persons=keep(reg["persons"]), places=keep(reg["places"])), ensure_ascii=False, separators=(",", ":")))
+    (R / "site/data/book.json").write_text(json.dumps(dict(openings=O, persons=keep(reg["persons"]), places=keep(reg["places"]), net=net), ensure_ascii=False, separators=(",", ":")))
     print(st, "persons", len(reg["persons"]), "places", len(reg["places"]))
 if __name__ == "__main__": main()

@@ -151,6 +151,7 @@
       ${r.f ? `<h2>Schreibungen</h2><p class="chips">${r.f.map((f) => `<span><i>${esc(f)}</i></span>`).join("")}</p>` : ""}
       <h2>Anderswo</h2>${r.links ? `<div class="list">${links(r)}</div>` : `<p class="muted">Keine passende Person in Vernetzte Vormoderne oder im HLS gefunden.</p>`}
       ${Object.keys(co).length ? `<h2>Zusammen genannt mit</h2><p class="chips">${Object.entries(co).sort((a, b) => b[1] - a[1]).slice(0, 20).map(([p, n]) => `<a href="#/person/${p}">${esc(Per.get(p).name)} <span class="muted">${n}</span></a>`).join("")}</p>` : ""}
+      ${B.net.some((b) => b[2] === id || b[3] === id) ? `<p><a href="#/netz?p=${id}">Im Schuldennetzwerk zeigen</a></p>` : ""}
       <h2>Einträge</h2><div class="list">${es.map(entryRow).join("")}</div></section>`; scrollTo(0, 0);
   }
   function map(el, R, opt) {
@@ -178,6 +179,89 @@
     if (r.lat != null) map($("map"), [r], true); scrollTo(0, 0);
   }
 
+  /* ---------- Netzwerk ---------- */
+  const ART = ["schuld", "gabe", "buerge"], lib = (u) => new Promise((ok, no) => { const s = document.createElement("script"); s.src = u; s.onload = ok; s.onerror = no; document.head.append(s); });
+  const wer = (id) => id === "S" ? "der Schreiber" : Per.get(id).name;
+  const WER = (id) => { const t = wer(id); return t[0].toUpperCase() + t.slice(1); };
+  function bezRow(b) {
+    const { e, o } = E.get(b[0]), satz = `${["Schuld", "Gibt", "Bürgt"][b[1]]}: <b>${esc(WER(b[2]))}</b> → <b>${esc(WER(b[3]))}</b>`;
+    return `<a class="row brow" href="${ohref(o, e.id)}"><span class="key ${ART[b[1]]}"></span><span><span>${satz}</span><span class="reg">${[b[4], b[5], b[6] && `auf Rechnung: ${wer(b[6]).replace(/^der S/, "S")}`, b[7] && "Richtung unsicher"].filter(Boolean).map(esc).join(" · ")}</span></span><span class="ext">${esc(oname(o))}${e.y ? `, ${e.y}` : ""}</span></a>`;
+  }
+  async function netz(P) {
+    nav("netz");
+    const ys = [...new Set(B.net.map((b) => E.get(b[0]).e.y).filter((y) => y && y < 1500))].sort();
+    app.innerHTML = `<section class="intro wide"><h1>Schuldennetzwerk</h1><p>Wer schuldet wem, wer zahlt oder liefert wem? Jeder Punkt ist eine Person, Gruppe oder Institution, jeder Pfeil eine Beziehung aus dem Buch; je dicker, desto mehr Einträge. In der Mitte steht der Schreiber: links von ihm, wer ihm etwas schuldet, rechts, wem er etwas schuldet, dazwischen, bei wem beides vorkommt oder nur Zahlungen stehen. Ein Klick auf einen Punkt zeigt die Einträge dahinter.</p></section>
+      <div class="filters netf"><label><input type="checkbox" id="n0" checked> <span class="key schuld"></span> Schulden</label><label><input type="checkbox" id="n1"> <span class="key gabe"></span> Zahlungen und Leistungen</label><label><input type="checkbox" id="ns"> ohne den Schreiber</label><label><input type="checkbox" id="nu"> auch unsichere</label>
+        <select id="ny" aria-label="Jahr"><option value="">alle Jahre</option>${ys.map((y) => `<option>${y}</option>`).join("")}</select><input id="nq" type="search" list="nl" placeholder="Person suchen" aria-label="Person im Netzwerk suchen"><datalist id="nl"></datalist></div>
+      <div class="netwrap"><div class="netbox"><svg id="net" role="img" aria-label="Netzwerk der Schulden und Zahlungen; dieselben Angaben stehen in der Liste daneben"></svg><div class="zoomb"><button type="button" id="zi" aria-label="vergrössern">+</button><button type="button" id="zo" aria-label="verkleinern">−</button><button type="button" id="zr" aria-label="alles zeigen">⤢</button></div><div id="tip" hidden></div></div><aside id="side" aria-live="polite"></aside></div>
+      <p class="small muted">Der Pfeil einer Schuld zeigt vom Schuldner zum Gläubiger, der einer Zahlung oder Lieferung von dem, der gibt, zu dem, der bekommt. Die Dicke zählt Einträge, nicht Geld: Beträge zu addieren wäre irreführend, weil dieselbe Schuld in mehreren Abrechnungen wiederkehrt und vieles in Wein, Käse oder Arbeit beglichen wurde. Die Beziehungen hat ein Sprachmodell dreimal unabhängig bestimmt; «unsicher» heisst, nur einer der Durchgänge nennt sie so oder die Richtung bleibt im Text offen. Mit einem Jahr erscheinen nur Einträge, deren Jahr bekannt ist.</p>`;
+    const box = $("net"); let d3 = window.d3, sel = P.get("p"), N = [], Lk = [], zoom, K = 1, was = "";
+    if (sel) { $("n1").checked = true; if (!B.net.some((b) => !b[7] && b.includes(sel))) $("nu").checked = true; }
+    const chosen = () => B.net.filter((b) => ($("n0").checked && b[1] !== 1 || $("n1").checked && b[1] === 1) && ($("nu").checked || !b[7]) && (!$("ns").checked || (b[2] !== "S" && b[3] !== "S")) && (!$("ny").value || String(E.get(b[0]).e.y) === $("ny").value));
+    const side = (R) => {
+      if (sel && sel !== "S" && !Per.has(sel)) sel = null;
+      if (sel) { const M = R.filter((b) => b[2] === sel || b[3] === sel); $("side").innerHTML = `<p class="small"><button type="button" id="un">← alle</button></p><h2>${esc(WER(sel))}</h2><p class="small muted">${plural(M.length, "Beziehung", "Beziehungen")}${sel !== "S" ? ` · <a href="#/person/${sel}">zur Person</a>` : ""}</p><div class="list">${M.map(bezRow).join("") || `<p class="empty">Mit dieser Auswahl keine Beziehung.</p>`}</div>`; $("un").onclick = () => { sel = null; draw(); }; return; }
+      const T = new Map(); R.forEach((b) => [b[2], b[3]].forEach((q, i) => { if (q === "S" || b[1] === 2) return; const t = T.get(q) || T.set(q, [0, 0, 0, 0]).get(q); t[b[1] * 2 + i]++; }));
+      const zahlt = $("n1").checked, sum = (a) => a[0] + a[1] + a[2] + a[3];
+      $("side").innerHTML = `<h2>${plural(T.size, "Person", "Personen")}, ${plural(R.length, "Beziehung", "Beziehungen")}</h2><table><thead><tr><th>Person</th><th title="Einträge, in denen die Person etwas schuldet">schuldet</th><th title="Einträge, in denen der Person etwas geschuldet wird">Gläubiger</th>${zahlt ? "<th>gibt</th><th>bekommt</th>" : ""}</tr></thead><tbody>${[...T].sort((a, b) => sum(b[1]) - sum(a[1])).map(([q, t]) => `<tr><td><button type="button" data-p="${q}">${esc(wer(q))}</button></td>${t.slice(0, zahlt ? 4 : 2).map((n) => `<td>${n || "·"}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+    };
+    $("side").addEventListener("click", (ev) => { const b = ev.target.closest("[data-p]"); if (b) { sel = b.dataset.p; draw(true); $("side").scrollTop = 0; } });
+    const W = 1000, H = 760;
+    function layout(R, solo) {
+      const at = new Map(N.map((n) => [n.id, n])), nd = new Map(), lk = new Map();
+      const add = (id) => nd.get(id) || nd.set(id, { id, w: 0, bal: 0, d: 0, x: at.get(id)?.x, y: at.get(id)?.y }).get(id);
+      R.forEach((b) => { const s = add(b[2]), t = add(b[3]); s.w++; t.w++; if (b[1] === 0) { if (b[3] === "S") { s.bal--; s.d++; } if (b[2] === "S") { t.bal++; t.d++; } }
+        const k = b[2] + b[3] + b[1]; (lk.get(k) || lk.set(k, { source: s, target: t, a: b[1], n: 0, u: true, B: [] }).get(k)).B.push(b); });
+      N = [...nd.values()]; Lk = [...lk.values()]; Lk.forEach((l) => { l.n = l.B.length; l.u = l.B.every((b) => b[7]); });
+      const S = nd.get("S"); if (S) { S.fx = W / 2; S.fy = H / 2; }
+      N.forEach((n) => { n.r = n.id === "S" ? 15 : 3 + Math.sqrt(n.w) * 1.5; n.tx = solo ? W / 2 : W / 2 + (n.d ? n.bal / n.d * 210 : 0); });
+      d3.forceSimulation(N).force("l", d3.forceLink(Lk).distance((l) => l.source.id === "S" || l.target.id === "S" ? 150 : 34).strength((l) => l.source.id === "S" || l.target.id === "S" ? .02 : .35))
+        .force("c", d3.forceManyBody().strength(solo ? -40 : -26).distanceMax(260)).force("o", d3.forceCollide((n) => n.r + 3.5).iterations(2))
+        .force("x", d3.forceX((n) => n.tx).strength(solo ? .05 : .12)).force("y", d3.forceY(H / 2).strength(solo ? .06 : .045))
+        .force("r", solo ? null : d3.forceRadial((n) => 110 + 60 / Math.sqrt(n.w), W / 2, H / 2).strength((n) => n.id !== "S" && Math.hypot(n.x - W / 2, n.y - H / 2) < 130 ? .5 : 0)).stop().tick(320);
+    }
+    const path = (l) => { const a = l.source, b = l.target, dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1, c = l.a === 1 ? .16 : .07, mx = (a.x + b.x) / 2 - dy * c, my = (a.y + b.y) / 2 + dx * c, e = Math.hypot(b.x - mx, b.y - my) || 1, r = b.r + 3 + l.w; return `M${a.x},${a.y}Q${mx},${my} ${b.x - (b.x - mx) / e * r},${b.y - (b.y - my) / e * r}`; };
+    let g, first = true;
+    function labels() {
+      const T = d3.zoomTransform(box), used = [], px = box.clientWidth / W || 1, fs = 12 / px / K; const top = new Set([...N].sort((a, b) => b.w - a.w).slice(0, 14).map((n) => n.id).concat("S", sel)), near = new Set(sel ? Lk.filter((l) => l.source.id === sel || l.target.id === sel).flatMap((l) => [l.source.id, l.target.id]) : []);
+      g.selectAll("text").style("font-size", fs + "px").attr("x", (n) => n.x + n.r + 3 / K).classed("on", (n) => n.id === sel).attr("dy", ".35em").style("display", null);
+      g.selectAll("text").nodes().map((el) => [el, d3.select(el).datum()]).sort((a, b) => (b[1].id === sel) - (a[1].id === sel) || (b[1].id === "S") - (a[1].id === "S") || b[1].w - a[1].w).forEach(([el, n]) => { el.style.display = (() => {
+        if (sel && !near.has(n.id) && n.id !== sel) return "none";
+        const w = el.textContent.length * fs * .52, b = [n.x + n.r, n.y - fs * .6, n.x + n.r + w, n.y + fs * .6]; if (used.some((u) => b[0] < u[2] && b[2] > u[0] && b[1] < u[3] && b[3] > u[1]) || !top.has(n.id) && N.some((m) => m !== n && (!sel || near.has(m.id)) && m.x + m.r > b[0] && m.x - m.r < b[2] && m.y + m.r > b[1] && m.y - m.r < b[3])) return "none"; used.push(b); return ""; })(); });
+    }
+    function paint() {
+      const s = d3.select(box).attr("viewBox", `0 0 ${W} ${H}`); s.selectAll("*").remove();
+      s.append("defs").selectAll("marker").data([0, 1, 2]).join("marker").attr("id", (a) => "pf" + a).attr("viewBox", "0 0 8 8").attr("refX", 2).attr("refY", 4).attr("markerWidth", 5.5).attr("markerHeight", 5.5).attr("markerUnits", "userSpaceOnUse").attr("orient", "auto").append("path").attr("d", "M0,0L8,4L0,8z").attr("class", (a) => "pf " + ART[a]);
+      g = s.append("g"); Lk.forEach((l) => { l.w = .8 + Math.sqrt(l.n) * .7; });
+      const e = g.append("g").selectAll("g").data(Lk).join("g").attr("class", (l) => `ed ${ART[l.a]}${l.u ? " un" : ""}`); e.append("path").attr("class", "v").attr("d", path).attr("stroke-width", (l) => l.w).attr("marker-end", (l) => `url(#pf${l.a})`); e.append("path").attr("class", "hitl").attr("d", path);
+      const n = g.append("g").selectAll("g").data([...N].sort((a, b) => (b.id === "S") - (a.id === "S") || b.w - a.w)).join("g").attr("class", (d) => "nd" + (d.id === "S" ? " me" : "")).attr("transform", (d) => `translate(${d.x},${d.y})`);
+      n.append("circle").attr("class", "hitl").attr("r", (d) => Math.max(d.r + 3, 9)); n.append("circle").attr("class", "v").attr("r", (d) => d.r); g.append("g").selectAll("text").data(n.data()).join("text").attr("class", (d) => d.id === "S" ? "me" : "").attr("y", (d) => d.y).text((d) => d.id === "S" ? "Der Schreiber" : wer(d.id));
+      const tip = $("tip"), show = (ev, h) => { tip.innerHTML = h; tip.hidden = false; const q = box.getBoundingClientRect(); tip.style.left = Math.min(ev.clientX - q.left + 12, q.width - 230) + "px"; tip.style.top = ev.clientY - q.top + 14 + "px"; }, hide = () => { tip.hidden = true; mark(sel); };
+      n.on("mousemove", (ev, d) => { mark(d.id); show(ev, `<b>${esc(WER(d.id))}</b><br>${plural(d.w, "Beziehung", "Beziehungen")}`); }).on("mouseleave", hide).on("click", (ev, d) => { ev.stopPropagation(); sel = d.id; draw(); });
+      e.on("mousemove", (ev, l) => show(ev, `${["Schuld", "Gibt", "Bürgt"][l.a]}: <b>${esc(WER(l.source.id))}</b> → <b>${esc(WER(l.target.id))}</b><br>${plural(l.n, "Eintrag", "Einträge")}${l.B.length < 4 ? l.B.map((b) => b[4]).filter(Boolean).map((t) => "<br>" + esc(t)).join("") : ""}`)).on("mouseleave", hide).on("click", (ev, l) => { ev.stopPropagation(); sel = l.source.id === "S" ? l.target.id : l.source.id; draw(); });
+      zoom = d3.zoom().scaleExtent([.6, 8]).filter((ev) => ev.type !== "wheel" || ev.ctrlKey || ev.metaKey).on("zoom", (ev) => { g.attr("transform", ev.transform); if (K !== ev.transform.k) { K = ev.transform.k; labels(); } });
+      s.call(zoom).on("dblclick.zoom", null).on("click", () => { if (sel) { sel = null; draw(); } });
+      $("zi").onclick = () => s.call(zoom.scaleBy, 1.5); $("zo").onclick = () => s.call(zoom.scaleBy, 1 / 1.5); $("zr").onclick = fit; fit();
+    }
+    const around = () => N.filter((n) => n.id === sel || Lk.some((l) => (l.source.id === sel && l.target === n) || (l.target.id === sel && l.source === n)));
+    function fit(ev, M = N) { const x = d3.extent(M, (n) => n.x), y = d3.extent(M, (n) => n.y); if (!M.length) return; const k = Math.min(3, .94 * Math.min(W / (x[1] - x[0] + 90), H / (y[1] - y[0] + 40))); d3.select(box).call(zoom.transform, d3.zoomIdentity.translate(W / 2 - k * (x[0] + x[1] + 60) / 2, H / 2 - k * (y[0] + y[1]) / 2).scale(k)); labels(); }
+    function mark(id) { const near = new Set([id]); Lk.forEach((l) => { if (l.source.id === id) near.add(l.target.id); if (l.target.id === id) near.add(l.source.id); }); g.selectAll(".ed").classed("off", (l) => id && l.source.id !== id && l.target.id !== id); g.selectAll(".nd").classed("off", (n) => id && !near.has(n.id)).classed("on", (n) => n.id === id); }
+    function draw(go) {
+      go = go === true;
+      const R = chosen(); side(R); history.replaceState(null, "", "#/netz" + (sel ? "?p=" + sel : "")); if (!d3) return;
+      const sig = [0, 1].map((i) => $("n" + i).checked) + $("ns").checked + $("nu").checked + $("ny").value;
+      if (sig !== was) { was = sig; layout(R, $("ns").checked); paint(); $("nl").innerHTML = N.filter((n) => n.id !== "S").map((n) => `<option value="${esc(wer(n.id))}">`).join(""); }
+      mark(sel); if (go && sel) fit(null, around()); labels();
+    }
+    ["n0", "n1", "ns", "nu", "ny"].forEach((i) => $(i).addEventListener("input", draw));
+    $("nq").addEventListener("change", () => { const n = N.find((q) => norm(wer(q.id)) === norm($("nq").value.trim())) || N.find((q) => $("nq").value.trim() && norm(wer(q.id)).includes(norm($("nq").value.trim()))); if (n) { sel = n.id; draw(true); } });
+    draw(true);
+    if (!d3) {
+      try { await lib("https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"); } catch { if (box.isConnected) box.outerHTML = `<p class="noimg">Die Zeichnung konnte nicht geladen werden; die Liste steht daneben.</p>`; return; }
+      if (box.isConnected) { d3 = window.d3; draw(true); }
+    }
+  }
+
   /* ---------- Suche ---------- */
   function search(P) {
     nav("suche"); const es = [...E.values()].map((x) => x.e).filter((e) => e.t || e.st === "index"), cnt = (f) => { const c = {}; es.forEach((e) => [].concat(f(e) || []).forEach((v) => { c[v] = (c[v] || 0) + 1; })); return Object.entries(c); };
@@ -202,7 +286,7 @@
   function route() {
     clean(); const [path, qs] = location.hash.replace(/^#\/?/, "").split("?"), a = path.split("/").map(decodeURIComponent);
     if (a[0] === "b") opening(a[1], a[2], a[3]); else if (a[0] === "personen") persons(); else if (a[0] === "person") person(a[1]);
-    else if (a[0] === "orte") places(); else if (a[0] === "ort") placeView(a[1]); else if (a[0] === "suche") search(new URLSearchParams(qs)); else if (a[0] === "ueber") about(); else home();
+    else if (a[0] === "orte") places(); else if (a[0] === "ort") placeView(a[1]); else if (a[0] === "suche") search(new URLSearchParams(qs)); else if (a[0] === "ueber") about(); else if (a[0] === "netz") netz(new URLSearchParams(qs)); else home();
   }
   addEventListener("keydown", (ev) => { if (!cur || ev.target.closest("input,select,#osd") || ev.metaKey || ev.ctrlKey || ev.altKey) return; const h = ev.key === "ArrowLeft" ? cur.prev : ev.key === "ArrowRight" ? cur.next : null; if (h) location.hash = h; });
   fetch("data/book.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((j) => {
